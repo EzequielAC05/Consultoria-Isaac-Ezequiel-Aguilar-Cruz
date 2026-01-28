@@ -1,0 +1,124 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+/* --- Barra de Navegación (Dibujo superior) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Separa Logo de los enlaces */
+    align-items: center;
+    background-color: #fff;
+    border: 2px solid #333; /* Borde estilo boceto */
+    padding: 15px 30px;
+    margin: 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-right: 2px solid #333; /* Línea divisoria vertical */
+    padding-right: 20px;
+    margin-right: 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 0; /* Sin espacio extra, usaremos bordes */
+    width: 100%;
+}
+
+.nav-links li {
+    flex: 1; /* Distribuye el espacio equitativamente */
+    text-align: center;
+    border-left: 2px solid #333; /* Líneas divisorias entre opciones */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    display: block;
+    padding: 5px 10px;
+}
+
+/* --- Formulario (Dibujo central) --- */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.contact-form {
+    background: white;
+    padding: 30px;
+    width: 100%;
+    max-width: 500px;
+    border: 2px solid #333; /* Borde externo del formulario */
+    border-radius: 10px; /* Un poco de redondeo como en el dibujo */
+}
+
+.input-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+/* Estilos de inputs generales */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #333;
+    background: #eef; /* Un tono ligero para diferenciar */
+    font-size: 1rem;
+    border-radius: 5px;
+}
+
+/* Estilo específico para el icono @ */
+.icon {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+/* Ajuste para que el texto no se encime al icono @ */
+input[type="email"] {
+    padding-left: 35px; 
+}
+
+/* Etiqueta "Notas" */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Botón Enviar */
+.btn-enviar {
+    display: block;
+    width: 100%; /* O ancho fijo si prefieres */
+    max-width: 150px;
+    margin-left: auto; /* Alinea a la derecha */
+    padding: 10px 20px;
+    background: transparent;
+    border: 2px solid #333;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px; /* Estilo botón dibujado */
+}
+
+.btn-enviar:hover {
+    background-color: #333;
+    color: white;
+}
